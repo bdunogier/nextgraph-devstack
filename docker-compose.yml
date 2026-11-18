@@ -88,5 +88,15 @@ services:
     network_mode: host
     restart: unless-stopped
 
+  broker-admin:
+    image: ghcr.io/reconnexion/ng-dev-broker-admin
+    build:
+      context: nextgraph-broker-admin
+      dockerfile: docker/Dockerfile
+      additional_contexts:
+        ngrepo: ./nextgraph-rs
+    network_mode: host
+    restart: unless-stopped
+
 volumes:
   ngd-data:
