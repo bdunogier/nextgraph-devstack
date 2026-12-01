@@ -24,7 +24,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && npm install -g pnpm@10.15.0
 
 # NextGraph requires its own fork of wasm-pack (see DEV.md)
-RUN cargo install wasm-pack --git https://git.nextgraph.org/NextGraph/wasm-pack.git --branch master --locked
+RUN cargo install wasm-pack --git https://git.elfaconsortium.eu/NextGraph/wasm-pack.git --branch master --locked
 
 ENV WEBPACK_PARALLELISM=1
 ENV NODE_OPTIONS="--max-old-space-size=3000"
